@@ -1,111 +1,24 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Account Deletion — Onsaemigol</title>
-<style>
-  :root { --bg:#ffffff; --ink:#1d1d1f; --sub:#6e6e73; --link:#0066cc; --line:#d2d2d7; --th:#f5f5f7; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#000000; --ink:#f5f5f7; --sub:#a1a1a6; --link:#2997ff; --line:#424245; --th:#1d1d1f; }
-  }
-  * { box-sizing:border-box; }
-  html { -webkit-text-size-adjust:100%; }
-  body { margin:0; background:var(--bg); color:var(--ink);
-         font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",Roboto,sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:32px 16px 72px; }
-  a { color:var(--link); text-decoration:none; }
-  a:hover { text-decoration:underline; }
-  .lang { margin:0 0 32px; font-size:14px; color:var(--sub); }
-  .lang strong { color:var(--ink); font-weight:600; }
-  h1 { font-size:28px; line-height:1.3; font-weight:700; margin:0 0 8px; letter-spacing:-0.01em; }
-  h2 { font-size:19px; line-height:1.4; font-weight:600; margin:40px 0 12px; padding-top:24px; border-top:1px solid var(--line); }
-  .meta { margin:0 0 32px; font-size:14px; color:var(--sub); }
-  p { margin:0 0 14px; }
-  ul, ol { margin:0 0 14px; padding-left:22px; }
-  li { margin:6px 0; }
-  dl.info { margin:0 0 16px; display:grid; grid-template-columns:max-content 1fr; gap:4px 20px; font-size:15px; }
-  dl.info dt { color:var(--sub); }
-  dl.info dd { margin:0; }
-  .table-wrap { overflow-x:auto; margin:12px 0 16px; }
-  table { width:100%; border-collapse:collapse; font-size:14px; line-height:1.55; }
-  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
-  th { background:var(--th); font-weight:600; }
-  .note { font-size:14px; color:var(--sub); }
-  footer { margin-top:56px; padding-top:16px; border-top:1px solid var(--line); font-size:13px; color:var(--sub); }
-  footer p { margin:0 0 4px; }
-</style>
-</head>
-<body>
-<main>
-
-<p class="lang"><strong>English</strong> | <a href="./" lang="ko">한국어</a></p>
-
-<h1>Account Deletion</h1>
-<p class="meta">Onsaemigol (Android · iOS) · Developer: Jeong Seong-yun (individual developer)</p>
-
-<dl class="info">
-    <dt>App</dt><dd>Onsaemigol (온새미골)</dd>
-    <dt>Developer</dt><dd>Jeong Seong-yun (정성윤), individual developer</dd>
-    <dt>Contact</dt><dd><a href="mailto:onsaemigol@gmail.com">onsaemigol@gmail.com</a></dd>
-</dl>
-
-<p>This page explains how to delete your Onsaemigol account and the data linked to it. You can delete it inside the app, or ask by email if the app is no longer installed. The Korean version is the authoritative text.</p>
-
-<h2>1. Delete in the app</h2>
-<ol>
-  <li>Open Onsaemigol and open <strong>Settings</strong>.</li>
-  <li>Tap <strong>Account · Data &gt; Delete account</strong> (계정 · 데이터 &gt; 계정 삭제).</li>
-  <li>Read the notice, tap [OK], type the confirmation word shown on screen, and tap [OK] again.</li>
-  <li>Confirm once more with the account you signed in with (Google on Android, Apple on iPhone).</li>
-  <li>When the app returns to the first screen, deletion is complete.</li>
-</ol>
-<p class="note">An internet connection is required. If the connection drops, the remaining steps continue the next time you open the app.</p>
-
-<h2>2. Request deletion without the app</h2>
-<p>If you have already removed the app, or deletion in the app does not finish, email us.</p>
-<ul>
-  <li>To: <a href="mailto:onsaemigol@gmail.com?subject=Account%20deletion%20request">onsaemigol@gmail.com</a></li>
-  <li>Subject: Account deletion request</li>
-  <li>Body: the email address of the Google account you signed in with. If you signed in with Apple, your in-game nickname and the date you last played.</li>
-</ul>
-<p>Sending from the same address you signed in with makes verification faster. We may reply to ask for more details to confirm it is your account. We delete the data and reply within <strong>10 days</strong> of receiving the request.</p>
-
-<h2>3. Data that is deleted</h2>
-<div class="table-wrap">
-<table>
-  <tr><th>Data</th><th>When</th></tr>
-  <tr><td>Account identifier (uid) and sign-in link, including the Google account email address, name and profile photo URL kept in the sign-in record</td><td>Deletion is requested immediately. Firebase Authentication may take up to 180 days to remove data from live and backup systems</td></tr>
-  <tr><td>Nickname and the game progress backed up to the cloud</td><td>Immediately</td></tr>
-  <tr><td>Game progress saved on this device</td><td>Immediately when deleted in the app; also removed when you uninstall the app</td></tr>
-  <tr><td>Usage statistics identifier</td><td>Reset immediately when deleted in the app</td></tr>
-</table>
-</div>
-
-<h2>4. Data that is kept, and for how long</h2>
-<p>The data below is not linked to your account. It stays for a fixed period after deletion and is then removed automatically.</p>
-<div class="table-wrap">
-<table>
-  <tr><th>Data</th><th>Retention</th></tr>
-  <tr><td>Usage statistics (only if you agreed to send diagnostics and usage statistics; pseudonymous)</td><td>Records tied to the pseudonymous identifier are deleted automatically after up to 2 months. Aggregate figures that cannot identify you (for example, daily user counts) may remain</td></tr>
-  <tr><td>Crash reports (only with the same consent)</td><td>Retained for 90 days before Firebase starts removing it from live and backup systems</td></tr>
-  <tr><td>Firebase installation ID (used to deliver settings and to check app integrity)</td><td>Uninstalling the app does not immediately delete Google's stored copy. Retention and deletion follow the relevant Firebase service's policy</td></tr>
-</table>
-</div>
-<p>The app has no payments, so no data is kept for legal record-keeping.</p>
-
-<p>Service-specific retention follows <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.</p>
-<h2>5. If you played as a guest</h2>
-<p>There is no account data on our servers. Use <strong>Settings &gt; Account · Data &gt; Local reset</strong> (로컬 초기화) in the app, or uninstall the app, to remove the game progress on your device.</p>
-
-<h2>6. Removing only the sign-in connection</h2>
-<p>Separately from account deletion, you can remove Onsaemigol from the list of third-party apps and services connected to your Google account (Google Account &gt; Security). On iPhone, use the "Sign in with Apple" list under your Apple Account in the Settings app.</p>
-
-<footer>
-  <p>Onsaemigol · Developer Jeong Seong-yun · <a href="../privacy/en.html">Privacy Policy</a> · <a href="../terms/en.html">Terms of Service</a> · Contact <a href="mailto:onsaemigol@gmail.com">onsaemigol@gmail.com</a></p>
-  <p>Last updated October 3, 2026</p>
-</footer>
-
-</main>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Account Deletion · 퇴사하고 민박집 (formerly Onsaemigol)</title><link rel="icon" href="../game/img/icon.png"><link rel="stylesheet" href="../doc.css"></head>
+<body><nav><a href="../game/" lang="ko">퇴사하고 민박집</a><a href="../privacy/en.html">Privacy Policy</a><a href="../terms/en.html">Terms of Service</a><a href="en.html">Account Deletion</a><a href="./" lang="ko">한국어</a></nav>
+<h1>Account Deletion</h1><p class="day">퇴사하고 민박집 (formerly Onsaemigol) · Developer: Jeong Seong-yun · Effective December 28, 2026</p>
+<p>Deleting your account removes your account and the game progress on our server right away. It cannot be undone. If you only delete the app, what is on the server stays there. The Korean version is the authoritative text.</p>
+<h2>Delete in the game</h2><ol><li>Tap the gear icon to open settings.</li><li>Under '계정' (Account), tap '계정 삭제' (Delete account), then tap '모두 지우기' (Delete everything) in the notice.</li><li>Confirm once more with the account you signed in with (Apple or Google).</li><li>When the game returns to the first screen, you are done.</li></ol>
+<p>An internet connection is required. If you are still on Onsaemigol 1.x, use Settings › Account · Data › Delete account (계정 · 데이터 › 계정 삭제).</p>
+<h2>If you have already deleted the app</h2><p>Install the app again, sign in with the same account, and follow the steps above. If that is difficult, email us. After confirming it is your account, we delete it and reply within 10 days.</p>
+<ul><li>To: <a href="mailto:onsaemigol@gmail.com?subject=Account%20deletion%20request">onsaemigol@gmail.com</a></li><li>Subject: Account deletion request</li><li>If you signed in with Google: tell us the email address of that account. Writing from that address makes it faster.</li><li>If you signed in with Apple: tell us the date you last played and, if you played Onsaemigol, your nickname there. We do not receive an email address from Apple sign-in, so an email alone may not be enough to find your account.</li></ul>
+<h2>What is deleted</h2><table><tr><th>Information</th><th>When</th></tr>
+<tr><td>Account number and sign-in data (with Google sign-in, also email address, name and profile photo URL)</td><td>Deletion is requested right away. It can take up to 180 days to be fully removed from Google's live and backup systems.</td></tr>
+<tr><td>Game progress on the server and on this device</td><td>Right away</td></tr>
+<tr><td>Friends' Guesthouses (친구 민박): your guesthouse look, gifts and notes you received, gifts and notes you left for friends</td><td>Right away. To delete only this and keep your account, tap '내 민박 닫기' (Close my guesthouse).</td></tr>
+<tr><td>Your old Onsaemigol nickname and the progress it saved on the server</td><td>Right away</td></tr></table>
+<h2>What is kept separately</h2><table><tr><th>Information</th><th>How and when it is deleted</th></tr>
+<tr><td>Reports from Friends' Guesthouses (numbers, the reported name and note)</td><td>Deleted after it is handled, within 1 year at the latest</td></tr>
+<tr><td>Friend code from Onsaemigol 1.x</td><td>Deleted together. Any remaining friend and block lists can no longer be linked to you.</td></tr><tr><td>Friend and block lists, and purchase records from Onsaemigol 1.x</td><td>If you want these deleted too, email us before you delete your account.</td></tr>
+<tr><td>Friend reports from Onsaemigol 1.x</td><td>Deleted within 1 year</td></tr>
+<tr><td>Usage statistics and crash reports you agreed to send from Onsaemigol 1.x</td><td>Google deletes statistics after 2 months and crash reports after 90 days. Totals that cannot identify you may remain.</td></tr>
+<tr><td>Old Onsaemigol files left on your device</td><td>Removed when you delete the app</td></tr>
+<tr><td>Information received by the ad tools (Unity)</td><td>Follows <a href="https://unity.com/legal/privacy-policy">Unity's retention policy</a></td></tr></table>
+<h2>If you played as a guest</h2><p>There is no progress on our server. Deleting the app removes your progress. Anything in your device backup (iCloud or Google) can be deleted in the backup settings of your device.</p>
+<h2>Removing only the sign-in connection</h2><p>On iPhone, use the 'Sign in with Apple' list under your Apple Account in the Settings app. For Google, use the third-party connections list in the Security menu of your Google Account. If the game is still listed after you delete your account, you can remove it there.</p>
+<h2>Contact</h2><p><a href="mailto:onsaemigol@gmail.com">onsaemigol@gmail.com</a></p></body></html>
